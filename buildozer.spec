@@ -19,6 +19,8 @@ icon.filename = icon.png
 android.permissions = INTERNET
 
 android.api = 36
+android.build_tools_version = 35.0.0
+android.accept_sdk_license = True
 android.minapi = 23
 android.archs = arm64-v8a, armeabi-v7a
 
@@ -26,5 +28,3 @@ android.archs = arm64-v8a, armeabi-v7a
 
 log_level = 2
 warn_on_root = 1
-android.build_tools_version = 35.0.0
-android.accept_sdk_license = True
