@@ -1,0 +1,28 @@
+
+[app]
+
+title = STAND BARRAGE
+package.name = standbarrage
+package.domain = com.solodevstudio
+
+source.dir = .
+source.include_exts = py,png,json
+version = 1.0
+
+requirements = python3,pygame
+
+orientation = landscape
+fullscreen = 1
+
+icon.filename = icon.png
+
+android.permissions = INTERNET
+
+android.api = 36
+android.minapi = 23
+android.archs = arm64-v8a, armeabi-v7a
+
+[buildozer]
+
+log_level = 2
+warn_on_root = 1
